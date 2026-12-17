@@ -1,0 +1,4 @@
+// Настройки сборки «Жол iOS».
+// Ключ Firebase лежит в Secrets.xcconfig — этого файла нет в репозитории (.gitignore).
+// Как его создать: скопируйте Secrets.example.xcconfig в Secrets.xcconfig и впишите ключ.
+#include? "Secrets.xcconfig"
