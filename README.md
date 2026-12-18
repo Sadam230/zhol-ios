@@ -2,7 +2,7 @@
 
 Казахский язык шаг за шагом: карта уровней, уроки с подсказками, верблюжонок Бота и свой ауыл за жамбы.
 
-**Команда:** _Имя Фамилия_ (индивидуальный проект)
+**Команда:** _Сайдамов Садам_ (индивидуальный проект)
 
 iOS-версия дипломного проекта «Жол» (Swift + UIKit + Storyboard). Данные, аккаунт и прогресс — с того же
 сервера, что у веб-версии: ученик продолжает с того места, где остановился.
@@ -26,15 +26,13 @@ iOS-версия дипломного проекта «Жол» (Swift + UIKit +
 
 ## Скриншоты
 
-> Положите скриншоты в папку `screenshots/` под этими именами.
-
 | Вход | Карта | Урок | Подсказка | Итог |
 |---|---|---|---|---|
 | ![](screenshots/login.png) | ![](screenshots/map.png) | ![](screenshots/lesson.png) | ![](screenshots/feedback.png) | ![](screenshots/result.png) |
 
-| Ауыл | Грамматика | Фильтр | Загрузка | Ошибка |
-|---|---|---|---|---|
-| ![](screenshots/auyl.png) | ![](screenshots/grammar.png) | ![](screenshots/filter.png) | ![](screenshots/loading.png) | ![](screenshots/error.png) |
+| Ауыл | Грамматика | Фильтр | Ошибка |
+|---|---|---|---|
+| ![](screenshots/auyl.png) | ![](screenshots/grammar.png) | ![](screenshots/filter.png) | ![](screenshots/error.png) |
 
 ## Swift-пакеты (SPM)
 
